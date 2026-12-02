@@ -109,5 +109,13 @@ public class Book {
     public static void resetCounter() {
         bookCount = 0;
         System.out.println("Book counter has been reset.");
-    }
+       
+        }
+     //task04
+        public boolean islong(){
+            if(pages > 300){
+                return  true;
+            }
+            return  false;
+}
 }

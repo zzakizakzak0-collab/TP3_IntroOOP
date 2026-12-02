@@ -44,7 +44,29 @@ public class MainApp {
         System.out.println("Total books created: " + Book.getBookCount());
 
         // Task 02 
-        Book book4 = new Book("rich dad poor dad", "robort kyodaki", 1200.0, 1997, 240);
+        Book book4 = new Book("rich dad poor dad", "robort kyosaki", 1200.0, 1999, 240);
         book4.displayInfo();
+        // Task 3
+
+System.out.println("\n=== Task 3 ===");
+
+book4.setPages(0);
+book4.displayInfo();
+
+book4.setPages(-10);
+book4.displayInfo();
+
+book4.setYear(2050);
+book4.displayInfo();
+
+// task03
+book4.setPages(350);
+book4.setYear(2020);
+book4.displayInfo();
+// Task 4
+System.out.println("Book 1 is long ? " + book1.islong());
+System.out.println("Book 2 is long ? " + book2.islong());
+System.out.println("Book 3 is long ? " + book3.islong());
+System.out.println("Book 4 is long ? " + book4.islong());
     }
 }
