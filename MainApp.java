@@ -43,8 +43,8 @@ public class MainApp {
         // H. Static counter
         System.out.println("Total books created: " + Book.getBookCount());
 
-        // Task 1 test
-        Book book4 = new Book("The Hobbit", "J.R.R. Tolkien", 2500.0, 1937, 310);
+        // Task 02 
+        Book book4 = new Book("rich dad poor dad", "robort kyodaki", 1200.0, 1997, 240);
         book4.displayInfo();
     }
 }

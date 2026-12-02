@@ -6,12 +6,13 @@ public class Book {
     private String author;
     private double price;
     private int year;
+    //task 01
     private int pages;
 
-    // 2. Static Attribute (shared by all objects)
+    
     private static int bookCount = 0;
 
-    // 3. Default Constructor
+
     public Book() {
         this.title = "Untitled";
         this.author = "Unknown";
@@ -28,6 +29,7 @@ public class Book {
         setAuthor(author);
         setPrice(price);
         setYear(year);
+        //task 01
         setPages(pages);
         bookCount++;
     }
@@ -42,6 +44,7 @@ public class Book {
     public String getAuthor() { return author; }
     public double getPrice() { return price; }
     public int getYear() { return year; }
+    //task01
     public int getPages() { return pages; }
     public static int getBookCount() { return bookCount; }
 
@@ -92,6 +95,7 @@ public class Book {
         System.out.println("Author : " + author);
         System.out.println("Price : " + price + " DA");
         System.out.println("Year : " + year);
+        //task01
         System.out.println("Pages : " + pages);
         System.out.println("----------------------------");
     }
